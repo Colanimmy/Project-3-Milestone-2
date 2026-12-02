@@ -1,7 +1,7 @@
 # PT Home-Plan Helper
 
 AI for Social Good mini project · Lab 1 (text generation) · SDG 3: Good Health and Well-Being
-Team: [team name] · Members: [names]
+Team: Team 10 · Members: Devin Nguyen, Samuel Berhanu, Yusef Atesoglu, Paulmend Vang
 
 This is a classroom prototype. All patients and plans are made up, it is not medical advice, and nothing actually gets sent to anyone.
 
@@ -69,4 +69,4 @@ The saved outputs in the notebook are from our own run. No API key is stored any
 
 ## AI assistance
 
-We used AI to help write, debug and test parts of the notebook, including the keyword patterns and the number checks. [Add what each of you changed or checked, and who can explain which API call, which design choice, and which test.]
+We used AI to help write, debug and test parts of the notebook, including the keyword patterns and the number checks.
